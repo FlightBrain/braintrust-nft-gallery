@@ -1,0 +1,1127 @@
+{
+  "kensington": {
+    "slug": "kensington",
+    "score": 118.25,
+    "breakdown": [
+      {
+        "trait": "HAIR_STYLE",
+        "value": "UNDERCUT",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "HAIR_COLOR",
+        "value": "LBLONDE",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "EYES",
+        "value": "BLUE",
+        "count": 6,
+        "weight": 2.5
+      },
+      {
+        "trait": "MOUTH",
+        "value": "BIG_GRIN",
+        "count": 7,
+        "weight": 2.14
+      },
+      {
+        "trait": "BEARD",
+        "value": "NONE",
+        "count": 10,
+        "weight": 1.5
+      },
+      {
+        "trait": "SHIRT",
+        "value": "ZIP_UP",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "FACE_SHAPE",
+        "value": "OVAL",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SIGNATURE",
+        "value": "AI_AGENT",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "ACCESSORY",
+        "value": "AR_GLASSES",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "BROW_STYLE",
+        "value": "NONE",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SKIN",
+        "value": "LIGHT",
+        "count": 8,
+        "weight": 1.88
+      }
+    ],
+    "tier": "MYTHIC",
+    "tier_color": "#FF3366",
+    "rank": 1
+  },
+  "shaune": {
+    "slug": "shaune",
+    "score": 99.0,
+    "breakdown": [
+      {
+        "trait": "HAIR_STYLE",
+        "value": "LONG_WAVY",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "HAIR_COLOR",
+        "value": "LBLONDE",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "EYES",
+        "value": "BLUE",
+        "count": 6,
+        "weight": 2.5
+      },
+      {
+        "trait": "MOUTH",
+        "value": "SMILE",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "BEARD",
+        "value": "NONE",
+        "count": 10,
+        "weight": 1.5
+      },
+      {
+        "trait": "SHIRT",
+        "value": "BUTTON_UP",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "FACE_SHAPE",
+        "value": "ROUND",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "SIGNATURE",
+        "value": "NECKLACE_GOLD",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "ACCESSORY",
+        "value": "EARRING_STUD",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "BROW_STYLE",
+        "value": "THICK",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "SKIN",
+        "value": "TAN",
+        "count": 1,
+        "weight": 15.0
+      }
+    ],
+    "tier": "LEGENDARY",
+    "tier_color": "#FFD93D",
+    "rank": 2
+  },
+  "ryan": {
+    "slug": "ryan",
+    "score": 93.75,
+    "breakdown": [
+      {
+        "trait": "HAIR_STYLE",
+        "value": "SHORT_PARTED",
+        "count": 5,
+        "weight": 3.0
+      },
+      {
+        "trait": "HAIR_COLOR",
+        "value": "BLONDE",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "EYES",
+        "value": "BLUE",
+        "count": 6,
+        "weight": 2.5
+      },
+      {
+        "trait": "MOUTH",
+        "value": "BIG_GRIN",
+        "count": 7,
+        "weight": 2.14
+      },
+      {
+        "trait": "BEARD",
+        "value": "NONE",
+        "count": 10,
+        "weight": 1.5
+      },
+      {
+        "trait": "SHIRT",
+        "value": "SWEATER",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "FACE_SHAPE",
+        "value": "OVAL",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SIGNATURE",
+        "value": "BT_PIN",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "ACCESSORY",
+        "value": "LASER_EYES",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "BROW_STYLE",
+        "value": "NONE",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SKIN",
+        "value": "LIGHT",
+        "count": 8,
+        "weight": 1.88
+      }
+    ],
+    "tier": "LEGENDARY",
+    "tier_color": "#FFD93D",
+    "rank": 3
+  },
+  "ava": {
+    "slug": "ava",
+    "score": 90.14,
+    "breakdown": [
+      {
+        "trait": "HAIR_STYLE",
+        "value": "BEACH_BLONDE",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "HAIR_COLOR",
+        "value": "BLONDE",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "EYES",
+        "value": "HAZEL",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "MOUTH",
+        "value": "BIG_GRIN",
+        "count": 7,
+        "weight": 2.14
+      },
+      {
+        "trait": "BEARD",
+        "value": "NONE",
+        "count": 10,
+        "weight": 1.5
+      },
+      {
+        "trait": "SHIRT",
+        "value": "SWEATER",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "FACE_SHAPE",
+        "value": "LONG",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "SIGNATURE",
+        "value": "NECKLACE_GOLD",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "ACCESSORY",
+        "value": "RED_LIPS",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "BROW_STYLE",
+        "value": "ARCHED",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "SKIN",
+        "value": "LIGHT_WARM",
+        "count": 5,
+        "weight": 3.0
+      }
+    ],
+    "tier": "RARE",
+    "tier_color": "#9D7AFF",
+    "rank": 4
+  },
+  "duncan": {
+    "slug": "duncan",
+    "score": 87.5,
+    "breakdown": [
+      {
+        "trait": "HAIR_STYLE",
+        "value": "SHORT_PARTED",
+        "count": 5,
+        "weight": 3.0
+      },
+      {
+        "trait": "HAIR_COLOR",
+        "value": "BROWN",
+        "count": 4,
+        "weight": 3.75
+      },
+      {
+        "trait": "EYES",
+        "value": "BROWN",
+        "count": 7,
+        "weight": 2.14
+      },
+      {
+        "trait": "MOUTH",
+        "value": "NEUTRAL",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "BEARD",
+        "value": "NONE",
+        "count": 10,
+        "weight": 1.5
+      },
+      {
+        "trait": "SHIRT",
+        "value": "HOODIE",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "FACE_SHAPE",
+        "value": "OVAL",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SIGNATURE",
+        "value": "QUESTION_MARK",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "ACCESSORY",
+        "value": "SUNGLASSES",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "BROW_STYLE",
+        "value": "NONE",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SKIN",
+        "value": "LIGHT",
+        "count": 8,
+        "weight": 1.88
+      }
+    ],
+    "tier": "RARE",
+    "tier_color": "#9D7AFF",
+    "rank": 5
+  },
+  "garrett": {
+    "slug": "garrett",
+    "score": 86.63,
+    "breakdown": [
+      {
+        "trait": "HAIR_STYLE",
+        "value": "MESSY",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "HAIR_COLOR",
+        "value": "BROWN",
+        "count": 4,
+        "weight": 3.75
+      },
+      {
+        "trait": "EYES",
+        "value": "BROWN",
+        "count": 7,
+        "weight": 2.14
+      },
+      {
+        "trait": "MOUTH",
+        "value": "SMIRK",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "BEARD",
+        "value": "STUBBLE",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "SHIRT",
+        "value": "POLO",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "FACE_SHAPE",
+        "value": "SQUARE",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "SIGNATURE",
+        "value": "CROWN",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "ACCESSORY",
+        "value": "AVIATORS",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "BROW_STYLE",
+        "value": "NONE",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SKIN",
+        "value": "LIGHT",
+        "count": 8,
+        "weight": 1.88
+      }
+    ],
+    "tier": "UNCOMMON",
+    "tier_color": "#00D9FF",
+    "rank": 6
+  },
+  "catherine": {
+    "slug": "catherine",
+    "score": 82.76,
+    "breakdown": [
+      {
+        "trait": "HAIR_STYLE",
+        "value": "LONG_STRAIGHT",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "HAIR_COLOR",
+        "value": "DBROWN",
+        "count": 4,
+        "weight": 3.75
+      },
+      {
+        "trait": "EYES",
+        "value": "BROWN",
+        "count": 7,
+        "weight": 2.14
+      },
+      {
+        "trait": "MOUTH",
+        "value": "SMILE",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "BEARD",
+        "value": "NONE",
+        "count": 10,
+        "weight": 1.5
+      },
+      {
+        "trait": "SHIRT",
+        "value": "SWEATER",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "FACE_SHAPE",
+        "value": "OVAL",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SIGNATURE",
+        "value": "HEADSET",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "ACCESSORY",
+        "value": "RED_LIPS",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "BROW_STYLE",
+        "value": "ARCHED",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "SKIN",
+        "value": "LIGHT_WARM",
+        "count": 5,
+        "weight": 3.0
+      }
+    ],
+    "tier": "UNCOMMON",
+    "tier_color": "#00D9FF",
+    "rank": 7
+  },
+  "keslar": {
+    "slug": "keslar",
+    "score": 80.61,
+    "breakdown": [
+      {
+        "trait": "HAIR_STYLE",
+        "value": "CURLY_SHORT",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "HAIR_COLOR",
+        "value": "DBROWN",
+        "count": 4,
+        "weight": 3.75
+      },
+      {
+        "trait": "EYES",
+        "value": "GREEN",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "MOUTH",
+        "value": "SMILE",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "BEARD",
+        "value": "STUBBLE",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "SHIRT",
+        "value": "BLAZER_OPEN",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "FACE_SHAPE",
+        "value": "SQUARE",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "SIGNATURE",
+        "value": "CROSS",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "ACCESSORY",
+        "value": "NONE",
+        "count": 6,
+        "weight": 2.5
+      },
+      {
+        "trait": "BROW_STYLE",
+        "value": "NONE",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SKIN",
+        "value": "LIGHT_WARM",
+        "count": 5,
+        "weight": 3.0
+      }
+    ],
+    "tier": "UNCOMMON",
+    "tier_color": "#00D9FF",
+    "rank": 8
+  },
+  "sacha": {
+    "slug": "sacha",
+    "score": 71.87,
+    "breakdown": [
+      {
+        "trait": "HAIR_STYLE",
+        "value": "MESSY",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "HAIR_COLOR",
+        "value": "BLACK",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "EYES",
+        "value": "BROWN",
+        "count": 7,
+        "weight": 2.14
+      },
+      {
+        "trait": "MOUTH",
+        "value": "SMIRK",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "BEARD",
+        "value": "NONE",
+        "count": 10,
+        "weight": 1.5
+      },
+      {
+        "trait": "SHIRT",
+        "value": "TSHIRT",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "FACE_SHAPE",
+        "value": "OVAL",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SIGNATURE",
+        "value": "CAP",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "ACCESSORY",
+        "value": "NONE",
+        "count": 6,
+        "weight": 2.5
+      },
+      {
+        "trait": "BROW_STYLE",
+        "value": "NONE",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SKIN",
+        "value": "WARM",
+        "count": 1,
+        "weight": 15.0
+      }
+    ],
+    "tier": "COMMON",
+    "tier_color": "#8B95A8",
+    "rank": 9
+  },
+  "evan": {
+    "slug": "evan",
+    "score": 71.75,
+    "breakdown": [
+      {
+        "trait": "HAIR_STYLE",
+        "value": "MESSY",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "HAIR_COLOR",
+        "value": "LBROWN",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "EYES",
+        "value": "BLUE",
+        "count": 6,
+        "weight": 2.5
+      },
+      {
+        "trait": "MOUTH",
+        "value": "BIG_GRIN",
+        "count": 7,
+        "weight": 2.14
+      },
+      {
+        "trait": "BEARD",
+        "value": "SCRUFF",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "SHIRT",
+        "value": "BUTTON_UP",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "FACE_SHAPE",
+        "value": "OVAL",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SIGNATURE",
+        "value": "PINT_GLASS",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "ACCESSORY",
+        "value": "NONE",
+        "count": 6,
+        "weight": 2.5
+      },
+      {
+        "trait": "BROW_STYLE",
+        "value": "NONE",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SKIN",
+        "value": "LIGHT",
+        "count": 8,
+        "weight": 1.88
+      }
+    ],
+    "tier": "COMMON",
+    "tier_color": "#8B95A8",
+    "rank": 10
+  },
+  "joe": {
+    "slug": "joe",
+    "score": 62.62,
+    "breakdown": [
+      {
+        "trait": "HAIR_STYLE",
+        "value": "SHORT_PARTED",
+        "count": 5,
+        "weight": 3.0
+      },
+      {
+        "trait": "HAIR_COLOR",
+        "value": "DBROWN",
+        "count": 4,
+        "weight": 3.75
+      },
+      {
+        "trait": "EYES",
+        "value": "BROWN",
+        "count": 7,
+        "weight": 2.14
+      },
+      {
+        "trait": "MOUTH",
+        "value": "SMIRK",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "BEARD",
+        "value": "STUBBLE",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "SHIRT",
+        "value": "SUIT_TIE",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "FACE_SHAPE",
+        "value": "OVAL",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SIGNATURE",
+        "value": "CHAIN",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "ACCESSORY",
+        "value": "SUNGLASSES",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "BROW_STYLE",
+        "value": "NONE",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SKIN",
+        "value": "LIGHT_WARM",
+        "count": 5,
+        "weight": 3.0
+      }
+    ],
+    "tier": "COMMON",
+    "tier_color": "#8B95A8",
+    "rank": 11
+  },
+  "alec": {
+    "slug": "alec",
+    "score": 60.27,
+    "breakdown": [
+      {
+        "trait": "HAIR_STYLE",
+        "value": "SLICK_BACK",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "HAIR_COLOR",
+        "value": "DBROWN",
+        "count": 4,
+        "weight": 3.75
+      },
+      {
+        "trait": "EYES",
+        "value": "BROWN",
+        "count": 7,
+        "weight": 2.14
+      },
+      {
+        "trait": "MOUTH",
+        "value": "BIG_GRIN",
+        "count": 7,
+        "weight": 2.14
+      },
+      {
+        "trait": "BEARD",
+        "value": "NONE",
+        "count": 10,
+        "weight": 1.5
+      },
+      {
+        "trait": "SHIRT",
+        "value": "SUIT_TIE",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "FACE_SHAPE",
+        "value": "OVAL",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SIGNATURE",
+        "value": "POCKET_SQUARE",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "ACCESSORY",
+        "value": "NONE",
+        "count": 6,
+        "weight": 2.5
+      },
+      {
+        "trait": "BROW_STYLE",
+        "value": "THICK",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "SKIN",
+        "value": "LIGHT",
+        "count": 8,
+        "weight": 1.88
+      }
+    ],
+    "tier": "COMMON",
+    "tier_color": "#8B95A8",
+    "rank": 12
+  },
+  "nick": {
+    "slug": "nick",
+    "score": 60.12,
+    "breakdown": [
+      {
+        "trait": "HAIR_STYLE",
+        "value": "SHORT_PARTED",
+        "count": 5,
+        "weight": 3.0
+      },
+      {
+        "trait": "HAIR_COLOR",
+        "value": "BROWN",
+        "count": 4,
+        "weight": 3.75
+      },
+      {
+        "trait": "EYES",
+        "value": "BROWN",
+        "count": 7,
+        "weight": 2.14
+      },
+      {
+        "trait": "MOUTH",
+        "value": "GRIN",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "BEARD",
+        "value": "SCRUFF",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "SHIRT",
+        "value": "POLO",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "FACE_SHAPE",
+        "value": "OVAL",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SIGNATURE",
+        "value": "CAP",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "ACCESSORY",
+        "value": "NONE",
+        "count": 6,
+        "weight": 2.5
+      },
+      {
+        "trait": "BROW_STYLE",
+        "value": "NONE",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SKIN",
+        "value": "LIGHT_WARM",
+        "count": 5,
+        "weight": 3.0
+      }
+    ],
+    "tier": "COMMON",
+    "tier_color": "#8B95A8",
+    "rank": 13
+  },
+  "chris": {
+    "slug": "chris",
+    "score": 59.5,
+    "breakdown": [
+      {
+        "trait": "HAIR_STYLE",
+        "value": "SHORT_PARTED",
+        "count": 5,
+        "weight": 3.0
+      },
+      {
+        "trait": "HAIR_COLOR",
+        "value": "BROWN",
+        "count": 4,
+        "weight": 3.75
+      },
+      {
+        "trait": "EYES",
+        "value": "BLUE",
+        "count": 6,
+        "weight": 2.5
+      },
+      {
+        "trait": "MOUTH",
+        "value": "BIG_GRIN",
+        "count": 7,
+        "weight": 2.14
+      },
+      {
+        "trait": "BEARD",
+        "value": "NONE",
+        "count": 10,
+        "weight": 1.5
+      },
+      {
+        "trait": "SHIRT",
+        "value": "POLO",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "FACE_SHAPE",
+        "value": "OVAL",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SIGNATURE",
+        "value": "WATCH",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "ACCESSORY",
+        "value": "GLASSES_CLEAR",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "BROW_STYLE",
+        "value": "NONE",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SKIN",
+        "value": "LIGHT",
+        "count": 8,
+        "weight": 1.88
+      }
+    ],
+    "tier": "COMMON",
+    "tier_color": "#8B95A8",
+    "rank": 14
+  },
+  "owen": {
+    "slug": "owen",
+    "score": 58.25,
+    "breakdown": [
+      {
+        "trait": "HAIR_STYLE",
+        "value": "CURLY_SHORT",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "HAIR_COLOR",
+        "value": "BLONDE",
+        "count": 3,
+        "weight": 5.0
+      },
+      {
+        "trait": "EYES",
+        "value": "BLUE",
+        "count": 6,
+        "weight": 2.5
+      },
+      {
+        "trait": "MOUTH",
+        "value": "BIG_GRIN",
+        "count": 7,
+        "weight": 2.14
+      },
+      {
+        "trait": "BEARD",
+        "value": "NONE",
+        "count": 10,
+        "weight": 1.5
+      },
+      {
+        "trait": "SHIRT",
+        "value": "TSHIRT",
+        "count": 2,
+        "weight": 7.5
+      },
+      {
+        "trait": "FACE_SHAPE",
+        "value": "OVAL",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SIGNATURE",
+        "value": "SURFBOARD",
+        "count": 1,
+        "weight": 15.0
+      },
+      {
+        "trait": "ACCESSORY",
+        "value": "NONE",
+        "count": 6,
+        "weight": 2.5
+      },
+      {
+        "trait": "BROW_STYLE",
+        "value": "NONE",
+        "count": 11,
+        "weight": 1.36
+      },
+      {
+        "trait": "SKIN",
+        "value": "LIGHT",
+        "count": 8,
+        "weight": 1.88
+      }
+    ],
+    "tier": "COMMON",
+    "tier_color": "#8B95A8",
+    "rank": 15
+  }
+}
